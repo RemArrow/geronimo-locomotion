@@ -12,9 +12,10 @@ Requested by playtester King: walking was fine, but the stick click went from 0 
 
 ## Install
 
-Needs [GML 2.4 or newer](https://github.com/RemArrow/geronimo-mod-loader/releases). Close the game and copy the
-`Locomotion` folder into `...\GERONIMO\Geronimo\Binaries\Win64\GML\plugins`. That gives you
-`GML\plugins\Locomotion\Locomotion.dll`. Settings appear in `GML\config\com.remarrow.locomotion.cfg` after the
+Needs [GML 2.4.2 or newer](https://github.com/RemArrow/geronimo-mod-loader/releases). Install it from GML Manager, or
+close the game and extract `Locomotion-*.zip` from
+[Releases](https://github.com/RemArrow/geronimo-locomotion/releases) into `...\GERONIMO\Geronimo\Binaries\Win64`.
+That gives you `GML\plugins\Locomotion\Locomotion.dll`. Settings appear in `GML\config\com.remarrow.locomotion.cfg` after the
 first launch.
 
 ## Why the stick click felt like 0 to 100
@@ -86,3 +87,5 @@ stick-click handler and moves the two motion controllers in opposite 25 cm swing
 
 `build.bat` (Visual Studio 2022, GML SDK from `..\ModLoader\include` or `external\gml`). `build.bat install`
 copies the plugin into the game.
+
+On Linux, `build.sh` (zig) does the same and `tests/run.sh` runs the harness under Proton.
